@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi there! 👋
 
-<!--
-**zwelakhedev/zwelakhedev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Zwelakhe Jam-Jam.
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring Software Engineer with a growing interest in Penetration Testing and Application Security.
+
+I'm currently building software projects while strengthening my knowledge of Java, Python, Linux, networking, and cybersecurity fundamentals.
+
+---
+
+## 🚀 Current Focus
+
+- Building Java projects
+- Learning Python
+- Studying Linux
+- Exploring Web Security
+- Practicing Git & GitHub
+
+---
+
+## 🛠️ Technologies
+
+- Java
+- Python
+- Git
+- GitHub
+- Linux
+
+---
+
+## 📌 Featured Projects
+
+Coming soon...
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: www.linkedin.com/in/zwelakhejamjam
